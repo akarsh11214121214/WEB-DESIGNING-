@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 48px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #d9f1e9;
+    color: #173c32;
+    font-family: Arial, sans-serif;
+}
+
+.booking-card {
+    width: min(760px, 100%);
+    padding: 30px;
+    background: #e8f8f1;
+    border: 1px solid #c5ded4;
+    border-top: 7px solid #57251d;
+    border-radius: 7px;
+}
+
+h1 {
+    margin: 0 0 30px;
+    color: #29231f;
+    text-align: center;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+fieldset {
+    margin-bottom: 24px;
+    padding: 18px;
+    border: 2px solid #c9ded5;
+    border-radius: 13px;
+}
+
+legend {
+    padding: 0 8px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+label {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    min-height: 48px;
+    padding: 11px 13px;
+    border: 3px solid #176c4c;
+    border-radius: 10px;
+    outline: none;
+    background: #e0f5eb;
+    color: #203b32;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+input:focus, select:focus {
+    border-color: #0d5038;
+    box-shadow: 0 0 0 3px rgba(23,108,76,0.13);
+}
+
+#phone, #guests {
+    border-color: #82483f;
+    background: #f1e9e5;
+}
+
+small {
+    color: #75463d;
+    font-size: 11px;
+}
+
+.room-group {
+    grid-column: 1 / -1;
+}
+
+.room-group select {
+    min-height: 54px;
+    border: 2px solid #a9c7ba;
+    background: #e8f8f1;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+button {
+    min-width: 112px;
+    padding: 15px 22px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.book-button {
+    color: white;
+    background: #762b1d;
+}
+
+.reset-button {
+    color: #263b33;
+    background: #c8d9d1;
+}
+
+button:hover {
+    filter: brightness(1.1);
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .booking-card {
+        padding: 20px 15px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .room-group {
+        grid-column: auto;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
